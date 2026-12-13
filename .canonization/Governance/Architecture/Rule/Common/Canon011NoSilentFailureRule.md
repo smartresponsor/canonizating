@@ -3,7 +3,7 @@
 ## Identity
 
 Canon: `Canon011`
-Gating mirror: `Canon011NoSilentFailureRule.php`
+Independent Gating rules: `PHP/Canon011NoSilentFailureRule.php` (`canon.011.no_silent_failure`), `Python/Canon011NoSilentFailureRule.php` (`canon.011.python.no_silent_failure`).
 
 ## Requirement
 When an operation is required by the active contract, failure must remain observable. Propagate, translate, or explicitly report the failure. A fallback is valid only when fallback behavior is itself part of the declared contract.
@@ -18,11 +18,12 @@ Silent failure destroys causality and converts infrastructure or domain defects 
 Best-effort telemetry, optional enrichment, probing, and other explicitly non-authoritative operations may suppress failure when the contract states that behavior and the suppression remains diagnosable where appropriate.
 
 ## Guardability
-Hard for empty catches and known swallow patterns; semantic for deciding whether a fallback is contractually valid. The existing PHP check retains its scope and result semantics. Python AST evidence is collected only when the component explicitly declares its production source roots and Canon011 is selected. A selected Python scan must fail rather than report a pass if its declared roots cannot be inventoried or parsed.
+Hard for empty catches and known swallow patterns; semantic for deciding whether a fallback is contractually valid. The existing PHP check retains its scope and result semantics. The PHP and Python rules are selected, executed and reported independently. The Python rule requires explicitly declared production source roots; it never invokes the PHP rule. A selected Python scan must fail rather than report a pass if its declared roots cannot be inventoried or parsed.
 
 ## Evidence Contract
 ```yaml
 evidence_contract:
+  gating_profiles: [PHP, Python]
   coverage: "all production PHP files (existing src/ contour); all Python source files within explicitly declared component.python_source_roots when configured"
   extraction: [catch_blocks, exception_suppression_patterns, fallback_return_patterns, error_handling_candidates, python_except_handler_locations_and_body_shapes, python_source_inventory_and_parse_status]
   body_read: candidates_only

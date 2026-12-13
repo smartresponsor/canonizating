@@ -17,7 +17,7 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon008 | `Canon008ComposerDependencyIntegrityRule.php` | hard | implemented; profile-gated by `namespace_packages` |
 | Canon009 | `Canon009ComponentHostBoundaryRule.php` | hard + semantic | implemented; profile-gated by `host_namespaces` |
 | Canon010 | `Canon010ArchitectureMigrationCompletenessRule.php` | composite | implemented; profile-gated by `forbidden_legacy_tokens` |
-| Canon011 | `Common/Canon011NoSilentFailureRule.php`, `Common/Canon011NoSilentFailurePythonRule.php` | hard + semantic | existing PHP enforcement unchanged; opt-in Python AST handler evidence; inert handlers fail, empty fallback candidates warn, incomplete Python evidence fails |
+| Canon011 | `PHP/Canon011NoSilentFailureRule.php`, `Python/Canon011NoSilentFailureRule.php` | hard + semantic | existing PHP enforcement unchanged; independently selectable Python AST rule; inert handlers fail, empty fallback candidates warn, incomplete Python evidence fails |
 | Canon012 | `Canon012TypedBoundaryContractRule.php` | semantic + hard candidates | implemented; profile-gated by `typed_boundary_internal_roots` |
 | Canon013 | `Canon013NoPlaceholderProductionLogicRule.php` | hard + semantic | implemented; explicit placeholders fail, TODO/FIXME comments review |
 | Canon014 | `Canon014ExecutableResponsibilityRule.php` | semantic/advisory | implemented as executable-size review heuristic |

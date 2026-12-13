@@ -8,7 +8,7 @@ The platform baseline is Symfony 8 and PHP 8.4. `App\\` is the platform namespac
 
 - `Rule/Common/` — cross-stack platform architecture rules, with existing declared applicability preserved.
 - `Rule/PHP/` — PHP/Symfony and current PHP-specific architecture rules.
-- Discover normative rules by `CanonNNN` across the profile directories; there is exactly one normative document per identity. Profile placement is not automatic enablement. Existing executable projection coverage and rule-set selection remain authoritative. Additional admitted profile names are `Python`, `TypeScript`, `JavaScript`, and `NodeJS` (runtime overlay); they do not contain accepted rules until those rules are individually implemented and reviewed. Rust is deferred. No empty profile directories are required.
+- Discover normative rules by `CanonNNN` across the profile directories; there is exactly one normative document per identity. Profile placement is not automatic enablement. Existing executable coverage and rule-set selection remain authoritative. Additional admitted profile names are `Python`, `TypeScript`, `JavaScript`, and `NodeJS` (runtime overlay); they do not contain accepted rules until those rules are individually implemented and reviewed. Rust is deferred. No empty profile directories are required.
 - `CANONICAL_RULES_JOURNAL.md` — evidence and decision history used while consolidating rules from component repositories.
 - `GUARD_MATRIX.md` — mapping from normative rules to executable checks in Gating.
 
@@ -31,7 +31,7 @@ The shared foreign key is `Canon003`; the mirrored semantic name makes human nav
 
 ## Cross-language architecture expansion
 
-The following crosswalk is a development guide to existing normative rules, not an independent canon or an activation of additional language checks. The existing PHP requirements and evidence contracts remain unchanged. Each extension must establish which part is language-independent, which part is stack-specific, and which parser or native tool can supply reliable evidence. Reuse an existing identity where normative meaning is shared; introduce a new ID only for a distinct invariant. A shared normative rule may be moved to Common with its primary and specialized executable projections in the matching profile only after reviewing and preserving existing enforcement.
+The following crosswalk is a development guide to existing normative rules, not an independent canon or an activation of additional language checks. The existing PHP requirements and evidence contracts remain unchanged. Each extension must establish which part is language-independent, which part is stack-specific, and which parser or native tool can supply reliable evidence. Reuse an existing identity where normative meaning is shared; introduce a new ID only for a distinct invariant. A shared normative rule may live in Common while its independent executable rules live under their own stack directories in Gating. Declare those stack names in its Evidence Contract as `gating_profiles`. Every stack rule has its own registered ID, selection, execution, result and tests; no stack rule calls another and no composite Common executor dispatches language checks. Existing rule IDs remain stable when applicable.
 
 | Architectural concern | Existing Canon anchors | Extension direction |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ The following crosswalk is a development guide to existing normative rules, not 
 
 The PHP/Symfony role vocabulary remains authoritative for PHP. Python modules and TypeScript/JavaScript files may express corresponding roles through functions or types without copying PHP naming mechanically. Server, Facade and Consumer are component responsibilities, not new mandatory source-directory layers. A server owns its functional capability, a facade exposes or delegates a declared capability, and a consumer orchestrates its use; the actual boundary and permitted dependencies must be established from component contracts rather than inferred from its name alone. NodeJS-specific lifecycle checks are an overlay for JavaScript or TypeScript, not a replacement for either language profile.
 
-Profile admission is structural only: exactly one normative document per Canon ID, primary executable mirror with the same profile and basename, and no unknown profile names or mixed legacy flat/profiled inventories. Existing Common and PHP inventories remain required; optional profiles need not exist until they own rules. Rule-set selection and evidence contracts determine enforcement; an admitted directory name by itself is not a quality claim.
+Profile admission is structural only: exactly one normative document per Canon ID, an exact-basename executable rule in every explicitly declared Gating profile (otherwise in the normative document profile), and no unknown or undeclared profiles or mixed legacy flat/profiled inventories. Existing Common and PHP inventories remain required; optional profiles need not exist until they own rules. Rule-set selection and evidence contracts determine enforcement; an admitted directory name by itself is not a quality claim.
 
 ## Canon admission boundary
 
