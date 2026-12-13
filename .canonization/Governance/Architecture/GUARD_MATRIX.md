@@ -7,7 +7,7 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon | Gating mirror | Guardability | Current status |
 | --- | --- | --- | --- |
 | Canon000 | `Canon000ComponentPrefixRule.php` | semantic + partial hard | implemented; profile-gated by `subject_prefix` |
-| Canon001 | `Canon001TechnicalRoleFirstRule.php` | hard + semantic | implemented |
+| Canon001 | `PHP/Canon001TechnicalRoleFirstRule.php`, `Python/Canon001TechnicalRoleFirstRule.php` | hard + semantic | independent checks; existing PHP unchanged; Python path-only role-first validation |
 | Canon002 | `Canon002InterfaceTreeMirrorsImplementationRule.php` | hard | implemented for typed mirror roots |
 | Canon003 | `Canon003DtoIsExplicitRule.php` | hard | implemented |
 | Canon004 | `Canon004SubjectFolderPlacementRule.php` | hard + profile exception | implemented; profile-gated by subject vocabulary |
