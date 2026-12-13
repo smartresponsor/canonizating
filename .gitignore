@@ -266,3 +266,13 @@ phpcs.xml
 
 # Local code-memory graph/index artifacts
 .codebase-memory/
+
+# Required platform gate ignore baseline
+.idea/
+*.iml
+/var/
+.DS_Store
+Thumbs.db
+node_modules/
+/.env.local
+/.env.*.local
