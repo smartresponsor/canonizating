@@ -388,7 +388,7 @@ Doctrine mapping/schema validation
 
 1. Прочитай repository-level инструкции и минимальные identity/applicability surfaces, необходимые для определения роли репозитория.
 2. Запусти дешёвый deterministic inventory/Gating contour до широкого чтения implementation.
-3. Для каждого failed/warning/suspicious `CanonNNN` прочитай соответствующий `Rule/CanonNNN...md` и его `## Evidence Contract`.
+3. Для каждого failed/warning/suspicious `CanonNNN` прочитай соответствующий `Rule/<profile>/CanonNNN...Rule.md` (найди единственное нормативное правило по идентификатору во всех профилях) и его `## Evidence Contract`.
 4. Проверь полный `coverage` contour правила, но извлекай только перечисленные `extraction` facts. Полный deterministic scan не означает полный semantic body read.
 5. Соблюдай `body_read` и `reasoning` как ограничения: `prohibited`/`none` запрещают broad reading/reasoning для обычной проверки; `candidates_only` разрешает чтение/semantic review только доказанных candidates.
 6. Расширяй read contour только после появления одного из rule-specific `escalation` signals. Не расширяй его «на всякий случай».
