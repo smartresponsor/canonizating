@@ -82,7 +82,7 @@ Canon056 intentionally stops at path-level OpenAPI mirror plus method-level evid
 
 Cruding clarified the important exception contour: generic delivery routes such as `/api/{crudPath}` and tokenized catch-all routes are not ordinary single OpenAPI operations. Their real external operation inventory is owned by the Cruding grammar/reserved-token model; Gating must consume an explicit operation inventory provider rather than reinterpreting CRUD tokens itself.
 
-## 2026-09-26 — Canon001/Canon004 topology drift correction
+## 2026-09-26 — Canon001/Canon004 topology drift correction (historical; depth requirement superseded 2026-12-13)
 
 Canon001 and Canon004 are explicitly complementary rather than competing topology rules. Canon001 owns only the first semantic token below `src/`: the technical role. Canon004 owns the earliest admissible placement of a configured component subject directory in ordinary technical trees. The former abstract `Invoice` example obscured the distinction between repository identity, subject token, technical direction, and terminal type, so the normative examples now use the real `Cruding` / `Crud` platform vocabulary. `src/Service/Operation/CrudApiCreateOperation.php` is canonical without a subject directory; if a `Crud` grouping directory is genuinely needed, `src/Service/Operation/Crud/CrudApiCreateOperation.php` is canonical while `src/Service/Crud/...` is premature.
 
@@ -135,7 +135,7 @@ Materialized rules: Canon000 through Canon010, with `Rule` as the terminal techn
 Important consolidation decisions:
 
 - `Contract/` is not globally forbidden, but may not be used as a generic dumping ground when a clearer typed interface role exists.
-- `Entity/<Component>/` is the only currently accepted early component-folder depth exception because Doctrine mappings, entity managers, aliases, and multiple DB connections can require it.
+- Historically (superseded for ordinary role trees on 2026-12-13), `Entity/<Component>/` was the only accepted early component-folder depth exception because Doctrine mappings, entity managers, aliases, and multiple DB connections can require it.
 - Component names ending in `-ing` are not mechanically stemmed. Platform vocabulary controls the PHP subject prefix.
 - `Gating` is executable enforcement of the canon, not a competing normative source.
 - Historical Federation/Orchestration sketch archives may provide evidence but do not override current normative rules.
@@ -251,3 +251,8 @@ Historical migrations, archives, schema mirrors, generated artifacts, or previou
 Canon031 was narrowed from all named methods to contract-significant public/protected behavior. Private helpers, PHP magic methods, constructors/destructors, and conventional `get*`/`set*`/`is*`/`has*` accessors are excluded from the method denominator and reported separately. This prevents the rule from rewarding ceremonial comments on self-describing accessors while preserving the 70% requirement for classes and meaningful callable contracts.
 
 Canon042 moved from trusted `covered`/`total` counters to `behavioral-ui-coverage-v2`. A repository-owned Composer/npm script now identifies itself as the evidence producer; each dimension publishes explicit `eligible` and `covered` stable identifiers plus `generatedAt`. Gating derives percentages from those inventories, rejects duplicate/out-of-denominator claims, rejects undeclared producers, and treats legacy counter-only JSON as unverifiable warning-level evidence.
+
+
+## 2026-12-13 — Optional semantic context, no mandatory intermediate direction
+
+Owner decision: supersede the former minimum fourth-path-level requirement. Technical role remains first. A meaningful Category, Billing, Crud or other subject may follow directly; a terminal type/module may carry context without a folder. Operation/Validation/etc. is optional only when it adds real distinction. Canon004 retains subject-first rejection and existing PHP Doctrine Entity depth/suffix constraints. Canon005 retains semantic review for redundant grouping. Canon019 retains the alternative taxonomy prohibition. Apply the same invariant to every stack with independent executable checks; no cross-stack dispatcher. Existing legacy migrations must not flag a path solely because the former intermediate level is absent.

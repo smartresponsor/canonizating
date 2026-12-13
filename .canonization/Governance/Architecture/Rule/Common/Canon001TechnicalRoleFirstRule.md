@@ -6,7 +6,7 @@ Canon: `Canon001`
 Independent Gating rules: `PHP/Canon001TechnicalRoleFirstRule.php` (`canon.001.technical_role_first`), `Python/Canon001TechnicalRoleFirstRule.php` (`canon.001.python.technical_role_first`).
 
 ## Requirement
-Inside `src/`, the first semantic directory must identify the technical role of the PHP type. Business context, family, specialization, or subject comes after that role. This rule defines only the first semantic token; subsequent subject placement remains constrained by Canon004. In ordinary technical trees, a component/subject token must therefore not be placed immediately below the technical-role root merely because Canon001 has already been satisfied. Canonical role roots include `Controller/`, `Service/`, `ServiceInterface/`, `Repository/`, `RepositoryInterface/`, `Entity/`, `DTO/`, `Form/`, `FormInterface/`, `Policy/`, `Builder/`, `BuilderInterface/`, `Responder/`, `Command/`, `Enum/`, `Event/`, `Snapshot/`, `Voter/`, `VoterInterface/`, `ValueObject/`, and other explicit technical-role roots such as `Accessor/`, `Cache/`, `Configurator/`, `Discovery/`, `Extractor/`, `Filter/`, `Formatter/`, `Generator/`, `Inspector/`, `Reader/`, `Renderer/`, `Scorer/`, `Stringifier/`, `Workflow/`, and `Writer/`. The list is not a closed catalog; an unknown root is an escalation candidate, not evidence by itself that the tree is business-subject-first.
+Inside `src/`, the first semantic directory must identify the technical role of the PHP type. Business context, family, specialization, or subject comes after that role. This rule defines only the first semantic token; subsequent subject placement remains constrained by Canon004. A meaningful business or component subject may follow the technical role directly. No intervening technical direction is mandatory. Canonical role roots include `Controller/`, `Service/`, `ServiceInterface/`, `Repository/`, `RepositoryInterface/`, `Entity/`, `DTO/`, `Form/`, `FormInterface/`, `Policy/`, `Builder/`, `BuilderInterface/`, `Responder/`, `Command/`, `Enum/`, `Event/`, `Snapshot/`, `Voter/`, `VoterInterface/`, `ValueObject/`, and other explicit technical-role roots such as `Accessor/`, `Cache/`, `Configurator/`, `Discovery/`, `Extractor/`, `Filter/`, `Formatter/`, `Generator/`, `Inspector/`, `Reader/`, `Renderer/`, `Scorer/`, `Stringifier/`, `Workflow/`, and `Writer/`. The list is not a closed catalog; an unknown root is an escalation candidate, not evidence by itself that the tree is business-subject-first.
 
 ## Python source topology
 
@@ -23,18 +23,17 @@ Symfony-oriented component trees must reveal what an object is before what busin
 ## Platform example
 For repository/component `Cruding`, the configured subject token is `Crud`.
 
-Canonical existing form, with the subject carried by the terminal class rather than repeated as a directory:
-`src/Service/Operation/CrudApiCreateOperation.php`
+Canonical flat form, with the subject carried by the terminal class:
+`src/Service/CrudApiCreateOperation.php`
 
 Canonical grouped form when an explicit subject directory is genuinely useful:
-`src/Service/Operation/Crud/CrudApiCreateOperation.php`
+`src/Service/Crud/CrudApiCreateOperation.php`
 
-Here `Service` is the technical role, `Operation` is the technical direction, `Crud` is the optional component subject directory, and `CrudApiCreateOperation` is the terminal type.
+Here `Service` is the technical role, `Crud` is the optional component subject directory, and `CrudApiCreateOperation` is the terminal type. An additional `Operation` directory is valid only if it contributes meaningful grouping.
 
 ## Bad examples
 `src/Crud/Service/CrudApiCreateOperation.php` is subject-first.
 
-`src/Service/Crud/CrudApiCreateOperation.php` introduces the `Crud` subject directory too early; Canon004 requires a meaningful technical direction before it.
 
 The repository name `Cruding` is not itself a directory requirement. Repository/component identity, configured subject token, technical role, technical direction, and terminal type are distinct concepts.
 
