@@ -15,6 +15,8 @@ Do not create ceremonial folders only for depth, semantic dumping buckets for un
 Namespaces are architecture. Every token should help an engineer predict responsibility.
 
 ## Good example
+`Service/Category/...` and `Service/Billing/...` when the context distinguishes responsibilities. Do not insert Operation or another intermediate token merely to reach a numeric depth.
+
 `Service/Resolver/Ordering/...` when `Resolver` is a stable family and `Ordering` is a real specialization.
 
 ## Bad example
