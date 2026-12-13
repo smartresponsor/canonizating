@@ -85,3 +85,9 @@ Canon062 does not validate OpenAPI document syntax, generated artifact freshness
 ```yaml
 evidence_contract:
   coverage: "supported OpenAPI profile path keys"
+  extraction: [declared_profile_key, declared_path, normalized_path, legacy_alias_presence]
+  body_read: prohibited
+  reasoning: none
+  escalation: [conflicting_normalized_paths, legacy_alias_without_canonical_key, legacy_alias_coexistence]
+  executable_evidence: ["Gating Canon062 profile path alias findings"]
+```

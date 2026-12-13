@@ -45,7 +45,7 @@ Consumers define:
 Hard for direct source-code consumer/domain leakage into Failing. Semantic review remains necessary for disguised business vocabulary.
 
 ## Evidence Contract
-
+```yaml
 evidence_contract:
   coverage: "Failing source dependency and vocabulary boundary"
   extraction: [composer_identity, php_imports, source_tokens, provider_contracts]
@@ -53,3 +53,4 @@ evidence_contract:
   reasoning: consumer vocabulary ownership
   escalation: [central_consumer_import, central_business_enumeration, reversed_dependency]
   executable_evidence: ["Gating Canon064 findings"]
+```

@@ -1,6 +1,6 @@
 # Architecture Guard Matrix
 
-This matrix describes enforcement opportunities. It does not define normative meaning; the corresponding `Rule/` file does.
+This matrix describes enforcement opportunities. It does not define normative meaning; the corresponding `Rule/<profile>/` file does.
 
 Repository-reading automation must also use the inline `## Evidence Contract` in that same `Rule/` file. The matrix intentionally does not duplicate coverage, extraction, body-read, reasoning, escalation, or executable-evidence contours; `CanonNNN` is the join key between Gating output and the normative rule-level contract.
 

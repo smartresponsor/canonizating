@@ -38,7 +38,7 @@ Canon066 also does not infer exhaustive failures from throw statements, responde
 Hard where explicit provider/inventory contracts are present. Consumer adoption is incremental until the Failing contract is calibrated.
 
 ## Evidence Contract
-
+```yaml
 evidence_contract:
   coverage: "declared failure definitions and operation failure membership"
   extraction: [failure_code, exception_mapping, operation_method, operation_path, declared_http_status]
@@ -46,3 +46,4 @@ evidence_contract:
   reasoning: none
   escalation: [duplicate_failure_code, duplicate_exception_mapping, duplicate_operation_inventory, unknown_operation_failure]
   executable_evidence: ["Failing registry/inventory validation", "Gating Canon066 findings"]
+```

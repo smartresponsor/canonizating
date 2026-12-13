@@ -62,3 +62,12 @@ Canon057 does not define OpenAPI parity, endpoint coverage, API breaking-change 
 Hard for first-party route paths that contain a version-looking `vN` segment anywhere under `/api`. Contextual for determining whether an unversioned `/api/...` route is legacy compatibility, canonical current API, or intentionally unversioned.
 
 ## Evidence Contract
+```yaml
+evidence_contract:
+  coverage: "first-party Symfony external HTTP route paths under /api containing version-looking segments"
+  extraction: [route_name, route_source, runtime_route_path, version_segment, version_segment_position]
+  body_read: paths_only
+  reasoning: none
+  escalation: [version_token_not_after_api, invalid_api_version_token, ambiguous_legacy_unversioned_route, unsupported_route_discovery]
+  executable_evidence: ["Gating Canon057 external API version-prefix findings"]
+```

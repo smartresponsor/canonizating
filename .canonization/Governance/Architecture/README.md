@@ -6,7 +6,9 @@ The platform baseline is Symfony 8 and PHP 8.4. `App\\` is the platform namespac
 
 ## Contents
 
-- `Rule/` — normative, self-contained architecture rules.
+- `Rule/Common/` — cross-stack platform architecture rules, with existing declared applicability preserved.
+- `Rule/PHP/` — PHP/Symfony and current PHP-specific architecture rules.
+- Discover normative rules by `CanonNNN` across the profile directories; there is exactly one normative document per identity. Profile placement is not automatic enablement. Existing executable projection coverage and rule-set selection remain authoritative. Python, TypeScript and NodeJS profiles are future expansion; Rust is reserved. No empty profile directories are required.
 - `CANONICAL_RULES_JOURNAL.md` — evidence and decision history used while consolidating rules from component repositories.
 - `GUARD_MATRIX.md` — mapping from normative rules to executable checks in Gating.
 

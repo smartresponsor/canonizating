@@ -35,7 +35,7 @@ A custom FailureCategory-to-HTTP-status taxonomy is not canonical merely because
 Hard for known framework-replacement declarations and custom transport primitives. Semantic/advisory for abstractions whose duplication cannot be proven syntactically.
 
 ## Evidence Contract
-
+```yaml
 evidence_contract:
   coverage: "Failing source framework/protocol boundary"
   extraction: [declared_types, inheritance, imports, response_protocol_literals]
@@ -43,3 +43,4 @@ evidence_contract:
   reasoning: distinguish integration from replacement
   escalation: [custom_http_exception_hierarchy, custom_http_status_catalogue, custom_http_kernel, competing_error_protocol]
   executable_evidence: ["Gating Canon065 findings"]
+```
