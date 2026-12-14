@@ -1,3 +1,7 @@
+> Historical record only. Explicit owner decision: industry quality, not active architecture. Original identity reserved. Inspecting PR #32 merged f225c782f626df5ebe214cc79bcef3ea33f2032e owns php-test-coverage. The original document follows verbatim for provenance.
+
+---
+
 # Canon040PhpTestCoverageRule — Executable PHP Code Requires Adequate Test Coverage
 
 ## Identity

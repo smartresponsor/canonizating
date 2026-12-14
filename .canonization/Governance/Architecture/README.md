@@ -49,7 +49,6 @@ The following crosswalk is a development guide to existing normative rules, not 
 | Visible technical responsibility | Canon001, Canon004, Canon006, Canon020 | Role-first source organization and explicit Python/TS/JS module role tokens before context, with language-native casing; optional meaningful context immediately after role, no Operation/Operations directory levels, mandatory intermediate direction, artificial classes or empty role directories. |
 | Explicit boundary contracts | Canon003 | Explicit DTO contracts. |
 | Independent component ownership | Canon009, Canon019, Canon021 | Explicit dependencies, no competing layer taxonomy, and exclusive generic CRUD ownership by Cruding. |
-| Failure and workflow responsibility | Canon011 | Observable mandatory failures. |
 | Persistence and effects | Canon049, Canon050, Canon051 | Keep persistence and state models separate from orchestration; make effectful dependencies explicit. |
 | Documentation and migration | Canon010, Canon017, Canon036, Canon055, Canon069 | Preserve shared governance and existing scope; extend evidence only where the target language requires it. |
 
@@ -86,6 +85,6 @@ When executable evidence is declared, applicability must be established cheaply 
 
 ## Owner classification of industry quality
 
-The owner explicitly classified Canon012, Canon014, Canon015 and Canon016 as industry code quality, not owner-authored architecture. These four identities are retired from active Rule inventory and reserved in Review history. Their independent Inspecting analyzers and quality guidance remain available. This supersedes the temporary restoration and does not waive any active Canon mirror requirement.
+The owner explicitly classified Canon011, Canon012, Canon013, Canon014, Canon015, Canon016, Canon031, Canon040 and Canon042 as industry code quality, not owner-authored architecture. These nine identities are retired from active Rule inventory and reserved in Review history. Their independent Inspecting analyzers and quality guidance remain available. This includes the explicit follow-up approval of five additional quality topics and supersedes the earlier temporary restoration and does not waive any active Canon mirror requirement.
 
 All other active rules, including Canon021 Cruding ownership, remain unchanged. Owner-specific naming, role-first placement, topology, ownership, dependencies and other architectural constraints stay canonical. Future removals require explicit owner classification; detector ambiguity alone is never sufficient.

@@ -297,3 +297,7 @@ Supersedes the normative retirement portions of the Canon012/014/015/016 cutover
 ## Final owner classification — four industry quality topics
 
 The owner explicitly classified Canon012/014/015/016 as industry code quality rather than valuable owner architecture. Retire these four active identities, preserve original history and independent Inspecting analyzers and quality guidance. Supersedes the temporary restoration only; the other 66 normative documents remain unchanged. Canon021 remains active. No pending-coverage mirror exception is needed for retired identities.
+
+## Owner-approved industry quality group — five additional topics
+
+Canon011/013/031/040/042 retired after explicit owner approval. Inspecting PR #32 merged f225c782f626df5ebe214cc79bcef3ea33f2032e owns eight analyzers. Preserve high/medium failure and placeholder findings, prior coverage thresholds and high-debt classifications, explicit incomplete evidence, AST-corrected PHPDoc denominator. Original documents archived under Review/. All other active Canons and mandatory tooling rules029/039/041 unchanged.
