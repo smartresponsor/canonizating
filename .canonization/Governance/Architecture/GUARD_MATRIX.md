@@ -20,7 +20,6 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon011 | `PHP/Canon011NoSilentFailureRule.php`, `Python/Canon011NoSilentFailureRule.php`, `TypeScript/Canon011NoSilentFailureRule.php`, `JavaScript/Canon011NoSilentFailureRule.php` | hard + semantic | independent PHP/Python/TS/JS; inert catches fail, empty fallback candidates warn; incomplete AST evidence fails |
 | Canon012 | `PHP/Canon012TypedBoundaryContractRule.php`, `Python/Canon012TypedBoundaryContractRule.php`, `TypeScript/Canon012TypedBoundaryContractRule.php`, `JavaScript/Canon012TypedBoundaryContractRule.php` | semantic + hard candidates | independent PHP/Python/TS/JS; TS explicit annotations, JS JSDoc, selected internal signatures; semantic candidates |
 | Canon013 | `Canon013NoPlaceholderProductionLogicRule.php` | hard + semantic | implemented; explicit placeholders fail, TODO/FIXME comments review |
-| Canon015 | `PHP/Canon015NoToolingArchitectureLeakRule.php`, `Python/Canon015NoToolingArchitectureLeakRule.php`, `TypeScript/Canon015NoToolingArchitectureLeakRule.php`, `JavaScript/Canon015NoToolingArchitectureLeakRule.php` | semantic/advisory | independent tooling type candidates; PHP unchanged; non-PHP AST and optional tooling inventory |
 | Canon016 | `Canon016ExplicitCompatibilityLifecycleRule.php` | semantic + hard metadata candidates | implemented as lifecycle-metadata review |
 | Canon017 | `Canon017DocumentationMatchesRuntimeRule.php` | composite | implemented; profile-gated by `stale_documentation_tokens` |
 | Canon018 | `Canon018ComposerIdentityMappingRule.php` | hard | implemented; derives namespace and subject identity from `composer.json:name` |
@@ -85,3 +84,5 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 ## Retired identities
 
 Canon014 is reserved and archived in [historical guidance](Review/Canon014ExecutableResponsibilityHistory.md); its size heuristic now belongs to Inspecting. It is not an active normative rule or Gating mirror.
+
+Canon015 is reserved and archived in [historical guidance](Review/Canon015ToolingArchitectureLeakHistory.md); its four independent advisory detectors now belong to Inspecting.
