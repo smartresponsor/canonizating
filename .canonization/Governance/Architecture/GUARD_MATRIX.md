@@ -10,7 +10,7 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon001 | `PHP/Canon001TechnicalRoleFirstRule.php`, `Python/Canon001TechnicalRoleFirstRule.php` | hard + semantic | independent checks; existing PHP unchanged; Python path-only role-first validation |
 | Canon002 | `Canon002InterfaceTreeMirrorsImplementationRule.php` | hard | implemented for typed mirror roots |
 | Canon003 | `Canon003DtoIsExplicitRule.php` | hard | implemented |
-| Canon004 | `PHP/Canon004SubjectFolderPlacementRule.php`, `Python/Canon004SubjectFolderPlacementRule.php`, `TypeScript/Canon004SubjectFolderPlacementRule.php`, `JavaScript/Canon004SubjectFolderPlacementRule.php` | hard + semantic | independent subject-first checks; direct meaningful context allowed; PHP Entity constraints retained |
+| Canon004 | `PHP/Canon004SubjectFolderPlacementRule.php`, `Python/Canon004SubjectFolderPlacementRule.php`, `TypeScript/Canon004SubjectFolderPlacementRule.php`, `JavaScript/Canon004SubjectFolderPlacementRule.php` | hard + semantic | independent subject-first and unconditional Operation/Operations directory rejection; direct meaningful context allowed; PHP Entity constraints retained |
 | Canon005 | `Canon005MeaningfulNamespaceTokensRule.php` | semantic/advisory | implemented as warning-level known-pattern detector |
 | Canon006 | `Canon006OneDominantTechnicalRoleRule.php` | semantic + hard suffix cases | implemented |
 | Canon007 | `Canon007Psr4IdentityRule.php` | hard | implemented |
