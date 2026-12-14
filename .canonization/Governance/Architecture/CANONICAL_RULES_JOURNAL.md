@@ -273,3 +273,7 @@ Owner clarification: do not reverse the technical-role and context tokens inside
 Owner clarification: ambiguous rules requiring review belong to Inspecting. Canonization owns normative objective invariants; Gating owns deterministic PASS/FAIL enforcement; Inspecting owns semantic evidence and remediation. Do not downgrade confirmed normative violations using severity or suppressions. Non-applicability must not imply conformity, and missing required evidence must fail when applicable.
 
 The migration register at Gating `docs/canon-inspection-migration-inventory.md` records 70 normative identities and 112 registered executors from the exact preceding heads. Preserve existing review findings until destination parity is qualified. First enforcement phase prevents demotion of existing explicit error-severity Canon failures; legacy advisory branches are retained during transfer. Inspecting repository custody blocks local implementation until repaired. Destination issue smartresponsor/inspecting#26. No normative identity is removed by this decision.
+
+## Canon014 retirement — destination qualified
+
+Inspecting PR #27 (merged c024b4e50928cfce4418dc2e0346479017ac44ed) owns the PHP executable size heuristic. Native quality and CLI passed; exact legacy fixture findings at thresholds 650 and 649. Retire Canon014 from the active rule inventory, reserve the ID, and preserve the original document under Review/. No replacement speculative gate.
