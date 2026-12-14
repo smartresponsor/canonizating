@@ -301,3 +301,7 @@ The owner explicitly classified Canon012/014/015/016 as industry code quality ra
 ## Owner-approved industry quality group — five additional topics
 
 Canon011/013/031/040/042 retired after explicit owner approval. Inspecting PR #32 merged f225c782f626df5ebe214cc79bcef3ea33f2032e owns eight analyzers. Preserve high/medium failure and placeholder findings, prior coverage thresholds and high-debt classifications, explicit incomplete evidence, AST-corrected PHPDoc denominator. Original documents archived under Review/. All other active Canons and mandatory tooling rules029/039/041 unchanged.
+
+## Stack quality classification
+
+Canon029/034/035/039/041 retired after Inspecting PR #33 merged 95c7b12ff69d1620f7b8c3667960166a9e11c784. Five independent analyzers preserve native tooling configuration, repository hygiene and container reuse evidence. Original external verification policy copied verbatim into EXTERNAL_VERIFICATION_CONTRACT.md in Inspecting. Canon037 explanatory cross-reference updated only; all normative requirements preserved. Canon007/018/030 and 008/010/017 unchanged.

@@ -29,17 +29,12 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon026 | `Canon026PlatformVersionBaselineRule.php` | hard | implemented; PHP 8.4+ and Symfony 8.1+ within Symfony 8.x |
 | Canon027 | `Canon027DatabaseEngineBaselineRule.php` | hard + contextual | implemented; rejects known non-canonical Doctrine relational drivers |
 | Canon028 | `Canon028DualDoctrineConnectionRule.php` | hard + semantic | implemented; checks `data`/PostgreSQL and `infra`/SQLite roles when persistence is present |
-| Canon029 | `Canon029MandatoryPhpQualityToolingRule.php` | hard local + orchestration external | local Gating requires PHP-CS-Fixer + PHPStan dependencies/config/scripts; autonomous RC/nightly verification additionally consumes external Inspecting evidence without making Inspecting a consumer dependency |
 | Canon030 | `Canon030DoctrineSchemaParityRule.php` | hard + runtime | implemented; requires an executable Doctrine schema-parity contract for ORM+migrations repositories |
 | Canon032 | `Canon032BundleRegistrationRule.php` | hard | implemented; requires reusable component bundle registration in standalone mode |
 | Canon033 | `Canon033ComposerManifestIdentityParityRule.php` | hard | implemented; compares development/production Composer identity without requiring identical dependencies |
-| Canon034 | `Canon034GitignoreBaselineRule.php` | hard + warning | implemented; missing `.gitignore` fails and incomplete ignore categories warn |
-| Canon035 | `Canon035SymfonyContainerReuseRule.php` | hard + warning | implemented; blocks request-time container invalidation and reviews custom container identity |
 | Canon036 | `Canon036DocumentationProducerOwnershipRule.php` | hard + semantic | implemented; blocks component-owned root Antora site descriptors while leaving narrative duplication to semantic review |
 | Canon037 | `Canon037GeneratedReferenceArtifactRule.php` | hard | implemented; blocks tracked `config/reference.php` generated source artifacts |
 | Canon038 | `Canon038ConfigYamlSubjectPrefixRule.php` | hard + semantic exception | implemented; namespaces component-owned YAML filenames while exempting framework/vendor bootstrap conventions |
-| Canon039 | `Canon039PhpTestToolingRule.php` | hard | PHPUnit dependency/config/source/branch/persistent text-summary execution contract |
-| Canon041 | `Canon041BehavioralUiTestToolingRule.php` | hard | Symfony Test Pack + Panther + Playwright dependencies/config/execution contract |
 | Canon043 | `Canon043DevelopmentComposerDependencyVersionRule.php` | hard | local sibling Composer path dependencies must use exact `dev-master` constraints and path-version identity |
 | Canon044 | `Canon044ObjectingSystemFieldNamingRule.php` | hard | Objecting system fields use entity-native Doctrine field/column names without `object` or `objecting` ownership prefixes |
 | Canon045 | `Canon045DevelopmentComposerRepositoryClosureRule.php` | hard | root development Composer manifest must expose the complete reachable local first-party path-repository closure |
@@ -79,3 +74,5 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 Canon012, Canon014, Canon015 and Canon016 are retired from the active inventory by explicit owner classification, not because of detector limitations. Their original identities are reserved and historical documents remain in Review/. Inspecting owns their quality guidance and analyzers. Canon021 and all other active rules remain unchanged.
 
 Canon011, Canon013, Canon031, Canon040 and Canon042 are also retired by explicit owner classification; Inspecting PR #32 owns their independent quality analyzers. No remaining architecture identity is changed.
+
+Canon029, Canon034, Canon035, Canon039 and Canon041 are retired into Inspecting (PR #33) by owner-approved stack quality classification. External verification orchestration policy remains separately documented in Inspecting.

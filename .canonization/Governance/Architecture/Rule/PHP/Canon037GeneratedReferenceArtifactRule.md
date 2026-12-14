@@ -58,8 +58,8 @@ config/reference.php          manually edited to change application behavior
 
 A derived reference has become a competing configuration source instead of being regenerated from the authoritative configuration.
 
-## Relationship to Canon034
-Canon034GitignoreBaselineRule establishes general ignore coverage for normal repository noise. Canon037 is narrower and stronger: it identifies a specific reproducible generated artifact that must not become repository source.
+## Relationship to repository hygiene
+Inspecting owns general ignore coverage for normal repository noise (historical Canon034). Canon037 is narrower and stronger: it identifies a specific reproducible generated artifact that must not become repository source.
 
 A suitable `.gitignore` entry supports this rule, but ignore coverage alone does not make a previously tracked generated file canonical.
 
