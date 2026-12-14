@@ -1,10 +1,4 @@
-> Historical migration record. The retirement of the normative rule was superseded by the owner clarification; the active original identity is restored in Rule/Common/Canon015NoToolingArchitectureLeakRule.md. Only the advisory executor was transferred.
-
-# Retired Canon015 — historical architecture guidance
-
-Retired from the active normative inventory after destination parity qualification. This identity remains reserved and must not be reused. Inspecting PR #28 merged 901f88022774ee8d59d46b254651e74d74a34f93 owns independent php-tooling, python-tooling, typescript-tooling and javascript-tooling analyzers. A reusable tooling declaration is an advisory candidate, not proof of runtime coupling. No deterministic runtime dependency predicate has been admitted. Original rule retained verbatim below for provenance.
-
----
+> Historical record only. Final explicit owner classification: industry code quality, not an active Canonization rule. The prior temporary restoration is superseded. The original identity is reserved; review guidance and independent analyzers belong to Inspecting.
 
 # Canon015NoToolingArchitectureLeakRule — Tooling Must Not Become a Shadow Runtime Architecture
 

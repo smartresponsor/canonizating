@@ -1,10 +1,4 @@
-> Historical migration record. The retirement of the normative rule was superseded by the owner clarification; the active original identity is restored in Rule/PHP/Canon016ExplicitCompatibilityLifecycleRule.md. Only the advisory executor was transferred.
-
-# Retired Canon016 — historical architecture guidance
-
-Retired from the active normative inventory after destination qualification. This identity is reserved and must not be reused. Inspecting PR #30 merged 59cb55952ee4f33f8e76e69263e481785d7d942b owns php-compatibility-lifecycle. A filename and marker heuristic cannot establish actual compatibility ownership or lifecycle completeness. No deterministic lifecycle metadata schema has been admitted. Original rule retained verbatim below for provenance.
-
----
+> Historical record only. Final explicit owner classification: industry code quality, not an active Canonization rule. The prior temporary restoration is superseded. The original identity is reserved; review guidance and independent analyzers belong to Inspecting.
 
 # Canon016ExplicitCompatibilityLifecycleRule — Compatibility Surfaces Require an Explicit Lifecycle
 
