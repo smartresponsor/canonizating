@@ -21,7 +21,7 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon012 | `PHP/Canon012TypedBoundaryContractRule.php`, `Python/Canon012TypedBoundaryContractRule.php`, `TypeScript/Canon012TypedBoundaryContractRule.php`, `JavaScript/Canon012TypedBoundaryContractRule.php` | semantic + hard candidates | independent PHP/Python/TS/JS; TS explicit annotations, JS JSDoc, selected internal signatures; semantic candidates |
 | Canon013 | `Canon013NoPlaceholderProductionLogicRule.php` | hard + semantic | implemented; explicit placeholders fail, TODO/FIXME comments review |
 | Canon014 | `Canon014ExecutableResponsibilityRule.php` | semantic/advisory | implemented as executable-size review heuristic |
-| Canon015 | `Canon015NoToolingArchitectureLeakRule.php` | hard + semantic | implemented as namespaced-type tooling detector |
+| Canon015 | `PHP/Canon015NoToolingArchitectureLeakRule.php`, `Python/Canon015NoToolingArchitectureLeakRule.php`, `TypeScript/Canon015NoToolingArchitectureLeakRule.php`, `JavaScript/Canon015NoToolingArchitectureLeakRule.php` | semantic/advisory | independent tooling type candidates; PHP unchanged; non-PHP AST and optional tooling inventory |
 | Canon016 | `Canon016ExplicitCompatibilityLifecycleRule.php` | semantic + hard metadata candidates | implemented as lifecycle-metadata review |
 | Canon017 | `Canon017DocumentationMatchesRuntimeRule.php` | composite | implemented; profile-gated by `stale_documentation_tokens` |
 | Canon018 | `Canon018ComposerIdentityMappingRule.php` | hard | implemented; derives namespace and subject identity from `composer.json:name` |
