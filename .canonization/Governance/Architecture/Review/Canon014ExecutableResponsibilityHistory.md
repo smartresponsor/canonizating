@@ -1,3 +1,9 @@
+# Retired Canon014 — historical architecture guidance
+
+Retired from the active normative inventory after independent Inspecting parity qualification. This identity is reserved and must not be reused. The executable size heuristic is now owned by Inspecting, analyzer `php-executable-responsibility`, finding `architecture.executable-responsibility-size`. Inspecting PR #27, merged c024b4e50928cfce4418dc2e0346479017ac44ed. Size is not a deterministic architecture violation. The following original rule is retained verbatim for provenance only.
+
+---
+
 # Canon014ExecutableResponsibilityRule — Executable Objects Orchestrate Instead of Accumulating Roles
 
 ## Identity
