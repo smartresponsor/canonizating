@@ -29,7 +29,7 @@ Canonical flat form, with the subject carried by the terminal class:
 Canonical grouped form when an explicit subject directory is genuinely useful:
 `src/Service/Crud/CrudApiCreateOperation.php`
 
-Here `Service` is the technical role, `Crud` is the optional component subject directory, and `CrudApiCreateOperation` is the terminal type. An additional `Operation` directory is valid only if it contributes meaningful grouping.
+Here `Service` is the technical role, `Crud` is the optional component subject directory, and `CrudApiCreateOperation` is the terminal type. An `Operation/` or `Operations/` directory level is prohibited by Canon004 without exception.
 
 ## Bad examples
 `src/Crud/Service/CrudApiCreateOperation.php` is subject-first.
