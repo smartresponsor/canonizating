@@ -17,8 +17,8 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon008 | `Canon008ComposerDependencyIntegrityRule.php` | hard | implemented; profile-gated by `namespace_packages` |
 | Canon009 | `Canon009ComponentHostBoundaryRule.php` | hard + semantic | implemented; profile-gated by `host_namespaces` |
 | Canon010 | `Canon010ArchitectureMigrationCompletenessRule.php` | composite | implemented; profile-gated by `forbidden_legacy_tokens` |
-| Canon011 | `PHP/Canon011NoSilentFailureRule.php`, `Python/Canon011NoSilentFailureRule.php` | hard + semantic | existing PHP enforcement unchanged; independently selectable Python AST rule; inert handlers fail, empty fallback candidates warn, incomplete Python evidence fails |
-| Canon012 | `PHP/Canon012TypedBoundaryContractRule.php`, `Python/Canon012TypedBoundaryContractRule.php` | semantic + hard candidates | independent checks; PHP scope unchanged; Python explicit internal roots and AST annotation candidates |
+| Canon011 | `PHP/Canon011NoSilentFailureRule.php`, `Python/Canon011NoSilentFailureRule.php`, `TypeScript/Canon011NoSilentFailureRule.php`, `JavaScript/Canon011NoSilentFailureRule.php` | hard + semantic | independent PHP/Python/TS/JS; inert catches fail, empty fallback candidates warn; incomplete AST evidence fails |
+| Canon012 | `PHP/Canon012TypedBoundaryContractRule.php`, `Python/Canon012TypedBoundaryContractRule.php`, `TypeScript/Canon012TypedBoundaryContractRule.php`, `JavaScript/Canon012TypedBoundaryContractRule.php` | semantic + hard candidates | independent PHP/Python/TS/JS; TS explicit annotations, JS JSDoc, selected internal signatures; semantic candidates |
 | Canon013 | `Canon013NoPlaceholderProductionLogicRule.php` | hard + semantic | implemented; explicit placeholders fail, TODO/FIXME comments review |
 | Canon014 | `Canon014ExecutableResponsibilityRule.php` | semantic/advisory | implemented as executable-size review heuristic |
 | Canon015 | `Canon015NoToolingArchitectureLeakRule.php` | hard + semantic | implemented as namespaced-type tooling detector |
