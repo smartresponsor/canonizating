@@ -17,8 +17,6 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon008 | `Canon008ComposerDependencyIntegrityRule.php` | hard | implemented; profile-gated by `namespace_packages` |
 | Canon009 | `PHP/Canon009ComponentHostBoundaryRule.php`, `Python/Canon009ComponentHostBoundaryRule.php`, `TypeScript/Canon009ComponentHostBoundaryRule.php`, `JavaScript/Canon009ComponentHostBoundaryRule.php` | hard + semantic | independent checks; PHP unchanged; explicit private host module prefixes and AST import evidence |
 | Canon010 | `Canon010ArchitectureMigrationCompletenessRule.php` | composite | implemented; profile-gated by `forbidden_legacy_tokens` |
-| Canon011 | `PHP/Canon011NoSilentFailureRule.php`, `Python/Canon011NoSilentFailureRule.php`, `TypeScript/Canon011NoSilentFailureRule.php`, `JavaScript/Canon011NoSilentFailureRule.php` | hard + semantic | independent PHP/Python/TS/JS; inert catches fail, empty fallback candidates warn; incomplete AST evidence fails |
-| Canon013 | `Canon013NoPlaceholderProductionLogicRule.php` | hard + semantic | implemented; explicit placeholders fail, TODO/FIXME comments review |
 | Canon017 | `Canon017DocumentationMatchesRuntimeRule.php` | composite | implemented; profile-gated by `stale_documentation_tokens` |
 | Canon018 | `Canon018ComposerIdentityMappingRule.php` | hard | implemented; derives namespace and subject identity from `composer.json:name` |
 | Canon019 | `PHP/Canon019NoAlternativeLayerTaxonomyRule.php`, `Python/Canon019NoAlternativeLayerTaxonomyRule.php`, `TypeScript/Canon019NoAlternativeLayerTaxonomyRule.php`, `JavaScript/Canon019NoAlternativeLayerTaxonomyRule.php` | hard + semantic | independent checks; PHP/Python unchanged; TS/JS forbidden root directories including empty |
@@ -33,7 +31,6 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon028 | `Canon028DualDoctrineConnectionRule.php` | hard + semantic | implemented; checks `data`/PostgreSQL and `infra`/SQLite roles when persistence is present |
 | Canon029 | `Canon029MandatoryPhpQualityToolingRule.php` | hard local + orchestration external | local Gating requires PHP-CS-Fixer + PHPStan dependencies/config/scripts; autonomous RC/nightly verification additionally consumes external Inspecting evidence without making Inspecting a consumer dependency |
 | Canon030 | `Canon030DoctrineSchemaParityRule.php` | hard + runtime | implemented; requires an executable Doctrine schema-parity contract for ORM+migrations repositories |
-| Canon031 | `Canon031PhpDocCoverageRule.php` | warning | meaningful class + contract-method PHPDoc coverage >=70%; private helpers, magic methods, constructors/destructors, and conventional accessors excluded and reported separately |
 | Canon032 | `Canon032BundleRegistrationRule.php` | hard | implemented; requires reusable component bundle registration in standalone mode |
 | Canon033 | `Canon033ComposerManifestIdentityParityRule.php` | hard | implemented; compares development/production Composer identity without requiring identical dependencies |
 | Canon034 | `Canon034GitignoreBaselineRule.php` | hard + warning | implemented; missing `.gitignore` fails and incomplete ignore categories warn |
@@ -42,9 +39,7 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon037 | `Canon037GeneratedReferenceArtifactRule.php` | hard | implemented; blocks tracked `config/reference.php` generated source artifacts |
 | Canon038 | `Canon038ConfigYamlSubjectPrefixRule.php` | hard + semantic exception | implemented; namespaces component-owned YAML filenames while exempting framework/vendor bootstrap conventions |
 | Canon039 | `Canon039PhpTestToolingRule.php` | hard | PHPUnit dependency/config/source/branch/persistent text-summary execution contract |
-| Canon040 | `Canon040PhpTestCoverageRule.php` | runtime + warning | line >=80%, method >=80%, branch >=70%; HIGH_TEST_DEBT below 50/50/40 |
 | Canon041 | `Canon041BehavioralUiTestToolingRule.php` | hard | Symfony Test Pack + Panther + Playwright dependencies/config/execution contract |
-| Canon042 | `Canon042BehavioralUiCoverageRule.php` | runtime + warning | schema-v2 repository-script provenance + explicit eligible/covered inventories; functional >=80%, behavioral >=80%, UI >=70%, critical =100%; legacy counter-only evidence is unverifiable |
 | Canon043 | `Canon043DevelopmentComposerDependencyVersionRule.php` | hard | local sibling Composer path dependencies must use exact `dev-master` constraints and path-version identity |
 | Canon044 | `Canon044ObjectingSystemFieldNamingRule.php` | hard | Objecting system fields use entity-native Doctrine field/column names without `object` or `objecting` ownership prefixes |
 | Canon045 | `Canon045DevelopmentComposerRepositoryClosureRule.php` | hard | root development Composer manifest must expose the complete reachable local first-party path-repository closure |
@@ -82,3 +77,5 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 ## Owner-approved industry quality transfers
 
 Canon012, Canon014, Canon015 and Canon016 are retired from the active inventory by explicit owner classification, not because of detector limitations. Their original identities are reserved and historical documents remain in Review/. Inspecting owns their quality guidance and analyzers. Canon021 and all other active rules remain unchanged.
+
+Canon011, Canon013, Canon031, Canon040 and Canon042 are also retired by explicit owner classification; Inspecting PR #32 owns their independent quality analyzers. No remaining architecture identity is changed.
