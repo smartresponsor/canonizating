@@ -18,7 +18,6 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon009 | `PHP/Canon009ComponentHostBoundaryRule.php`, `Python/Canon009ComponentHostBoundaryRule.php`, `TypeScript/Canon009ComponentHostBoundaryRule.php`, `JavaScript/Canon009ComponentHostBoundaryRule.php` | hard + semantic | independent checks; PHP unchanged; explicit private host module prefixes and AST import evidence |
 | Canon010 | `Canon010ArchitectureMigrationCompletenessRule.php` | composite | implemented; profile-gated by `forbidden_legacy_tokens` |
 | Canon011 | `PHP/Canon011NoSilentFailureRule.php`, `Python/Canon011NoSilentFailureRule.php`, `TypeScript/Canon011NoSilentFailureRule.php`, `JavaScript/Canon011NoSilentFailureRule.php` | hard + semantic | independent PHP/Python/TS/JS; inert catches fail, empty fallback candidates warn; incomplete AST evidence fails |
-| Canon012 | `PHP/Canon012TypedBoundaryContractRule.php`, `Python/Canon012TypedBoundaryContractRule.php`, `TypeScript/Canon012TypedBoundaryContractRule.php`, `JavaScript/Canon012TypedBoundaryContractRule.php` | semantic + hard candidates | independent PHP/Python/TS/JS; TS explicit annotations, JS JSDoc, selected internal signatures; semantic candidates |
 | Canon013 | `Canon013NoPlaceholderProductionLogicRule.php` | hard + semantic | implemented; explicit placeholders fail, TODO/FIXME comments review |
 | Canon016 | `Canon016ExplicitCompatibilityLifecycleRule.php` | semantic + hard metadata candidates | implemented as lifecycle-metadata review |
 | Canon017 | `Canon017DocumentationMatchesRuntimeRule.php` | composite | implemented; profile-gated by `stale_documentation_tokens` |
@@ -86,3 +85,5 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 Canon014 is reserved and archived in [historical guidance](Review/Canon014ExecutableResponsibilityHistory.md); its size heuristic now belongs to Inspecting. It is not an active normative rule or Gating mirror.
 
 Canon015 is reserved and archived in [historical guidance](Review/Canon015ToolingArchitectureLeakHistory.md); its four independent advisory detectors now belong to Inspecting.
+
+Canon012 is reserved and archived in [historical guidance](Review/Canon012TypedBoundaryContractHistory.md); its four advisory detectors now belong to Inspecting.
