@@ -19,7 +19,6 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon010 | `Canon010ArchitectureMigrationCompletenessRule.php` | composite | implemented; profile-gated by `forbidden_legacy_tokens` |
 | Canon011 | `PHP/Canon011NoSilentFailureRule.php`, `Python/Canon011NoSilentFailureRule.php`, `TypeScript/Canon011NoSilentFailureRule.php`, `JavaScript/Canon011NoSilentFailureRule.php` | hard + semantic | independent PHP/Python/TS/JS; inert catches fail, empty fallback candidates warn; incomplete AST evidence fails |
 | Canon013 | `Canon013NoPlaceholderProductionLogicRule.php` | hard + semantic | implemented; explicit placeholders fail, TODO/FIXME comments review |
-| Canon016 | `Canon016ExplicitCompatibilityLifecycleRule.php` | semantic + hard metadata candidates | implemented as lifecycle-metadata review |
 | Canon017 | `Canon017DocumentationMatchesRuntimeRule.php` | composite | implemented; profile-gated by `stale_documentation_tokens` |
 | Canon018 | `Canon018ComposerIdentityMappingRule.php` | hard | implemented; derives namespace and subject identity from `composer.json:name` |
 | Canon019 | `PHP/Canon019NoAlternativeLayerTaxonomyRule.php`, `Python/Canon019NoAlternativeLayerTaxonomyRule.php`, `TypeScript/Canon019NoAlternativeLayerTaxonomyRule.php`, `JavaScript/Canon019NoAlternativeLayerTaxonomyRule.php` | hard + semantic | independent checks; PHP/Python unchanged; TS/JS forbidden root directories including empty |
@@ -87,3 +86,5 @@ Canon014 is reserved and archived in [historical guidance](Review/Canon014Execut
 Canon015 is reserved and archived in [historical guidance](Review/Canon015ToolingArchitectureLeakHistory.md); its four independent advisory detectors now belong to Inspecting.
 
 Canon012 is reserved and archived in [historical guidance](Review/Canon012TypedBoundaryContractHistory.md); its four advisory detectors now belong to Inspecting.
+
+Canon016 is reserved and archived in [historical guidance](Review/Canon016CompatibilityLifecycleHistory.md); its advisory filename/marker detector now belongs to Inspecting.
