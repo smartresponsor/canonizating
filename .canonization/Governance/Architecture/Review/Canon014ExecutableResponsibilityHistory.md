@@ -1,3 +1,5 @@
+> Historical migration record. The retirement of the normative rule was superseded by the owner clarification; the active original identity is restored in Rule/PHP/Canon014ExecutableResponsibilityRule.md. Only the advisory executor was transferred.
+
 # Retired Canon014 — historical architecture guidance
 
 Retired from the active normative inventory after independent Inspecting parity qualification. This identity is reserved and must not be reused. The executable size heuristic is now owned by Inspecting, analyzer `php-executable-responsibility`, finding `architecture.executable-responsibility-size`. Inspecting PR #27, merged c024b4e50928cfce4418dc2e0346479017ac44ed. Size is not a deterministic architecture violation. The following original rule is retained verbatim for provenance only.

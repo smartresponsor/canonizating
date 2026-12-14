@@ -289,3 +289,7 @@ Inspecting PR #29 merged c274f5f4232e91359da04ba0583a4bb32744467a. Four independ
 ## Canon016 retirement — destination qualified
 
 Inspecting PR #30 merged 59cb55952ee4f33f8e76e69263e481785d7d942b. Native quality 135 tests/562 assertions; six new regression tests, exact four legacy finding messages matched, native CLI passed. Retire advisory Canon016, reserve identity and preserve original document. No speculative replacement gate or new mandatory lifecycle metadata schema.
+
+## Owner clarification — preserve normative architecture independently of automation
+
+Supersedes the normative retirement portions of the Canon012/014/015/016 cutovers. Restore original active identities and unchanged Requirement, Prohibited, Rationale and Exceptions sections. Preserve transferred Inspecting analyzers and tests. Declare deterministic Gating coverage pending, not compliant. Owner-specific architecture, naming, topology, folder placement, capability ownership and dependency limits stay canonical. Industry code quality belongs to Inspecting. Canon021 unchanged; exclusive Cruding ownership is not an advisory quality recommendation. Further classification must preserve owner requirements.

@@ -18,7 +18,11 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon009 | `PHP/Canon009ComponentHostBoundaryRule.php`, `Python/Canon009ComponentHostBoundaryRule.php`, `TypeScript/Canon009ComponentHostBoundaryRule.php`, `JavaScript/Canon009ComponentHostBoundaryRule.php` | hard + semantic | independent checks; PHP unchanged; explicit private host module prefixes and AST import evidence |
 | Canon010 | `Canon010ArchitectureMigrationCompletenessRule.php` | composite | implemented; profile-gated by `forbidden_legacy_tokens` |
 | Canon011 | `PHP/Canon011NoSilentFailureRule.php`, `Python/Canon011NoSilentFailureRule.php`, `TypeScript/Canon011NoSilentFailureRule.php`, `JavaScript/Canon011NoSilentFailureRule.php` | hard + semantic | independent PHP/Python/TS/JS; inert catches fail, empty fallback candidates warn; incomplete AST evidence fails |
+| Canon012 | Pending deterministic coverage; Inspecting: `php-typed-boundary`, `python-typed-boundary`, `typescript-typed-boundary`, `javascript-typed-boundary` | owner norm; semantic evidence | Active normative requirement; inspection is not a compliance verdict. |
 | Canon013 | `Canon013NoPlaceholderProductionLogicRule.php` | hard + semantic | implemented; explicit placeholders fail, TODO/FIXME comments review |
+| Canon014 | Pending deterministic coverage; Inspecting: `php-executable-responsibility` | owner norm; semantic evidence | Active normative requirement; inspection is not a compliance verdict. |
+| Canon015 | Pending deterministic coverage; Inspecting: `php-tooling`, `python-tooling`, `typescript-tooling`, `javascript-tooling` | owner norm; semantic evidence | Active normative requirement; inspection is not a compliance verdict. |
+| Canon016 | Pending deterministic coverage; Inspecting: `php-compatibility-lifecycle` | owner norm; semantic evidence | Active normative requirement; inspection is not a compliance verdict. |
 | Canon017 | `Canon017DocumentationMatchesRuntimeRule.php` | composite | implemented; profile-gated by `stale_documentation_tokens` |
 | Canon018 | `Canon018ComposerIdentityMappingRule.php` | hard | implemented; derives namespace and subject identity from `composer.json:name` |
 | Canon019 | `PHP/Canon019NoAlternativeLayerTaxonomyRule.php`, `Python/Canon019NoAlternativeLayerTaxonomyRule.php`, `TypeScript/Canon019NoAlternativeLayerTaxonomyRule.php`, `JavaScript/Canon019NoAlternativeLayerTaxonomyRule.php` | hard + semantic | independent checks; PHP/Python unchanged; TS/JS forbidden root directories including empty |
@@ -79,12 +83,6 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 - **semantic** — automation can identify suspicious cases, but architectural intent must be interpreted.
 - **advisory** — primarily a review rule; automation may provide hints only.
 
-## Retired identities
+## Coverage debt
 
-Canon014 is reserved and archived in [historical guidance](Review/Canon014ExecutableResponsibilityHistory.md); its size heuristic now belongs to Inspecting. It is not an active normative rule or Gating mirror.
-
-Canon015 is reserved and archived in [historical guidance](Review/Canon015ToolingArchitectureLeakHistory.md); its four independent advisory detectors now belong to Inspecting.
-
-Canon012 is reserved and archived in [historical guidance](Review/Canon012TypedBoundaryContractHistory.md); its four advisory detectors now belong to Inspecting.
-
-Canon016 is reserved and archived in [historical guidance](Review/Canon016CompatibilityLifecycleHistory.md); its advisory filename/marker detector now belongs to Inspecting.
+Canon012, Canon014, Canon015 and Canon016 are active owner rules with pending deterministic Gating coverage. Their independent Inspecting analyzers preserve advisory evidence. The structural mirror validates this explicit mapping; it does not certify conformity or imply these rules are optional. Canon021 is unchanged.

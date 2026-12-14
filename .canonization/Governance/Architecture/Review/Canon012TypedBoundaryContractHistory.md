@@ -1,3 +1,5 @@
+> Historical migration record. The retirement of the normative rule was superseded by the owner clarification; the active original identity is restored in Rule/Common/Canon012TypedBoundaryContractRule.md. Only the advisory executor was transferred.
+
 # Retired Canon012 — historical architecture guidance
 
 Retired from the active normative inventory after destination parity qualification. This identity remains reserved and must not be reused. Inspecting PR #29 merged c274f5f4232e91359da04ba0583a4bb32744467a owns independent php-typed-boundary, python-typed-boundary, typescript-typed-boundary and javascript-typed-boundary analyzers. Broad annotations are candidates, not proof of a forbidden stable internal contract. Explicit scope and parser errors are inspection completeness concerns. Original rule retained verbatim below for provenance.

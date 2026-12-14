@@ -18,11 +18,11 @@ Canonization owns normative meaning. Gating owns executable enforcement. Canoniz
 
 ### Deterministic enforcement and semantic inspection
 
-Owner decision (2026-12-13): Canonization defines objective platform-specific invariants with an explicit applicability predicate, evidence contract and deterministic acceptance criterion. Gating owns PASS/FAIL enforcement of applicable invariants. Inspecting owns semantic review, design quality, code smells, architectural leakage candidates, SOLID, maintainability, confidence and remediation. A heuristic is not elevated to a mandatory violation merely because a parser can detect it.
+Owner decision (2026-12-13): Canonization owns all owner-authored platform-specific architecture requirements, including topology, naming, technical-role organization, component ownership, dependency restrictions and lifecycle constraints. Their normative force is independent of whether a deterministic acceptance criterion is currently implementable. Gating owns PASS/FAIL enforcement of applicable invariants. Inspecting owns semantic review, design quality, code smells, architectural leakage candidates, SOLID, maintainability, confidence and remediation. A heuristic is not elevated to a mandatory violation merely because a parser can detect it.
 
 Non-applicability is a distinct technical state, not a PASS. Missing or invalid mandatory evidence for an applicable rule must fail rather than be hidden by SKIPPED or a warning. Operational/reporting metadata is distinct from the normative outcome. A confirmed applicable violation may not be downgraded or suppressed by reporting configuration; an actual normative exception must be explicitly defined by the owner contract and deterministically evaluated. Objective thresholds and required evidence remain gating concerns; subjective quality judgments belong to Inspecting.
 
-Migration is staged. Existing semantic/advisory findings and their tests must remain preserved until independent destination analyzers are qualified. Mixed rules retain their deterministic predicates, and review-only branches move to Inspecting. Entirely advisory identities require an explicit retirement/history mapping and synchronized mirror/registry changes. This decision sets the target boundary; existing executor behavior is not claimed to have completed cutover. Do not admit additional advisory rules to Gating during migration. Inspecting does not invoke Gating executors or depend on Gating at runtime to generate its findings.
+Migration is staged. Existing semantic/advisory findings and their tests must remain preserved until independent destination analyzers are qualified. Mixed rules retain their deterministic predicates, and review-only branches move to Inspecting. Industry-only quality checks belong to Inspecting. Owner-authored normative rules must not be retired, weakened, replaced or reclassified as optional because a detector is heuristic. For an active owner rule without a qualified deterministic predicate, preserve the original identity, requirements, prohibitions and exceptions, declare explicit pending Gating coverage and link independent inspection evidence. Any actual change to normative policy requires a separate owner decision. This decision sets the target boundary; existing executor behavior is not claimed to have completed cutover. Do not admit additional advisory rules to Gating during migration. Inspecting does not invoke Gating executors or depend on Gating at runtime to generate its findings.
 
 Track: smartresponsor/canonizating#9, smartresponsor/gating#26, smartresponsor/inspecting#26. The implementation inventory is maintained in Gating's `docs/canon-inspection-migration-inventory.md`.
 
@@ -47,15 +47,15 @@ The following crosswalk is a development guide to existing normative rules, not 
 | Architectural concern | Existing Canon anchors | Extension direction |
 | --- | --- | --- |
 | Visible technical responsibility | Canon001, Canon004, Canon006, Canon020 | Role-first source organization and explicit Python/TS/JS module role tokens before context, with language-native casing; optional meaningful context immediately after role, no Operation/Operations directory levels, mandatory intermediate direction, artificial classes or empty role directories. |
-| Explicit boundary contracts | Canon003 | Explicit DTO contracts; semantic evaluation of broad internal annotations belongs to Inspecting (retired Canon012). |
-| Independent component ownership | Canon009, Canon019 | Explicit dependencies and no competing layer taxonomy; potential shadow tooling architecture is reviewed by Inspecting (retired Canon015). |
-| Failure and workflow responsibility | Canon011 | Observable mandatory failures; cohesive entrypoint orchestration and compatibility lifecycle candidates are reviewed by Inspecting (retired Canon014 and Canon016). |
+| Explicit boundary contracts | Canon003, Canon012 | Explicit typed internal contracts; semantic evidence belongs to Inspecting when deterministic enforcement is pending. |
+| Independent component ownership | Canon009, Canon015, Canon019, Canon021 | Explicit dependencies, no shadow runtime tree or competing layer taxonomy, and exclusive generic CRUD ownership by Cruding. |
+| Failure and workflow responsibility | Canon011, Canon014, Canon016 | Observable mandatory failures, typed subordinate responsibilities and explicit compatibility lifecycle. |
 | Persistence and effects | Canon049, Canon050, Canon051 | Keep persistence and state models separate from orchestration; make effectful dependencies explicit. |
 | Documentation and migration | Canon010, Canon017, Canon036, Canon055, Canon069 | Preserve shared governance and existing scope; extend evidence only where the target language requires it. |
 
 The PHP/Symfony role vocabulary remains authoritative for PHP. Python modules and TypeScript/JavaScript files may express corresponding roles through functions or types without copying PHP naming mechanically. Server, Facade and Consumer are component responsibilities, not new mandatory source-directory layers. A server owns its functional capability, a facade exposes or delegates a declared capability, and a consumer orchestrates its use; the actual boundary and permitted dependencies must be established from component contracts rather than inferred from its name alone. NodeJS-specific lifecycle checks are an overlay for JavaScript or TypeScript, not a replacement for either language profile.
 
-Profile admission is structural only: exactly one normative document per Canon ID, an exact-basename executable rule in every explicitly declared Gating profile (otherwise in the normative document profile), and no unknown or undeclared profiles or mixed legacy flat/profiled inventories. Existing Common and PHP inventories remain required; optional profiles need not exist until they own rules. Rule-set selection and evidence contracts determine enforcement; an admitted directory name by itself is not a quality claim.
+Profile admission is structural only: exactly one normative document per Canon ID, an exact-basename executable rule in every explicitly declared Gating profile (otherwise in the normative document profile), except for explicitly pending deterministic coverage with independent inspection evidence, and no unknown or undeclared profiles or mixed legacy flat/profiled inventories. Existing Common and PHP inventories remain required; optional profiles need not exist until they own rules. Rule-set selection and evidence contracts determine enforcement; an admitted directory name by itself is not a quality claim.
 
 ## Canon admission boundary
 
@@ -82,10 +82,11 @@ Automation may broaden beyond the declared contour only after observing a rule-s
 
 When executable evidence is declared, applicability must be established cheaply first, then the executable evidence should be run. Semantic inspection follows only when that evidence fails, is unavailable, or is explicitly classified as ambiguous by the rule.
 
-Retired Canon identities remain reserved and documented under Review/; they are excluded from active mirror coverage. Canon014 has been retired to Inspecting after destination qualification.
 
-Canon015 is likewise retired and reserved after qualified independent Inspecting analyzers for PHP, Python, TypeScript and JavaScript.
+## Owner rule preservation and pending deterministic coverage
 
-Canon012 is retired and reserved after qualified independent Inspecting typed-boundary analyzers.
+The owner decision supersedes retirement of Canon012, Canon014, Canon015 and Canon016. All four are restored to the active Rule inventory with their original Requirement, Prohibited, Rationale and Exceptions sections unchanged. Only their advisory executors moved to Inspecting. Existing Canon021 and all other normative requirements remain unchanged.
 
-Canon016 is retired and reserved after qualified Inspecting compatibility lifecycle analysis.
+For these rules the Evidence Contract explicitly declares `gating_coverage: pending` and a nonempty `inspection_analyzers` list. This is an automation coverage gap, not a waiver, not a SKIPPED compliance result and not a PASS. The structural mirror reports pending IDs separately from executable mirrors; it does not verify analyzer implementation or certify target conformity. Ordinary mirror requirements remain unchanged for all other rules. Admission of any additional pending mapping requires owner-reviewed evidence and must not be inferred from a missing executor.
+
+Industry-standard SOLID, cohesion/coupling, generic design-pattern quality and complexity measurements belong in Inspecting. Platform-specific architecture policies remain in Canonization. No wholesale removal of owner rules or promotion of heuristics to hard failures.
