@@ -11,7 +11,7 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon002 | `Canon002InterfaceTreeMirrorsImplementationRule.php` | hard | implemented for typed mirror roots |
 | Canon003 | `Canon003DtoIsExplicitRule.php` | hard | implemented |
 | Canon004 | `PHP/Canon004SubjectFolderPlacementRule.php`, `Python/Canon004SubjectFolderPlacementRule.php`, `TypeScript/Canon004SubjectFolderPlacementRule.php`, `JavaScript/Canon004SubjectFolderPlacementRule.php` | hard + semantic | independent subject-first and unconditional Operation/Operations directory rejection; direct meaningful context allowed; PHP Entity constraints retained |
-| Canon005 | `Canon005MeaningfulNamespaceTokensRule.php` | semantic/advisory | implemented as warning-level known-pattern detector |
+| Canon005 | `PHP/Canon005MeaningfulNamespaceTokensRule.php`, `Python/Canon005MeaningfulNamespaceTokensRule.php`, `TypeScript/Canon005MeaningfulNamespaceTokensRule.php`, `JavaScript/Canon005MeaningfulNamespaceTokensRule.php` | semantic/advisory | independent checks; PHP unchanged; known ceremonial sequences and adjacent repeated directory candidates for other stacks |
 | Canon006 | `PHP/Canon006OneDominantTechnicalRoleRule.php`, `Python/Canon006OneDominantTechnicalRoleRule.php`, `TypeScript/Canon006OneDominantTechnicalRoleRule.php`, `JavaScript/Canon006OneDominantTechnicalRoleRule.php` | semantic + hard suffix cases | PHP unchanged; Python AST/name evidence; TS/JS module-name and top-level class AST evidence; explicit module roles must precede context |
 | Canon007 | `Canon007Psr4IdentityRule.php` | hard | implemented |
 | Canon008 | `Canon008ComposerDependencyIntegrityRule.php` | hard | implemented; profile-gated by `namespace_packages` |
