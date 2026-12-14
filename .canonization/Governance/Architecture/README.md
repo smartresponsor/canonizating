@@ -35,7 +35,7 @@ The following crosswalk is a development guide to existing normative rules, not 
 
 | Architectural concern | Existing Canon anchors | Extension direction |
 | --- | --- | --- |
-| Visible technical responsibility | Canon001, Canon004, Canon006, Canon020 | Role-first source organization with language-native package/module casing; optional meaningful context immediately after role, no Operation/Operations directory levels, mandatory intermediate direction, artificial classes or empty role directories. |
+| Visible technical responsibility | Canon001, Canon004, Canon006, Canon020 | Role-first source organization and explicit Python/TS/JS module role tokens before context, with language-native casing; optional meaningful context immediately after role, no Operation/Operations directory levels, mandatory intermediate direction, artificial classes or empty role directories. |
 | Explicit boundary contracts | Canon003, Canon012 | Typed DTOs, records, schemas, value objects or equivalent explicit contracts; validate dynamic data at the boundary. |
 | Independent component ownership | Canon009, Canon015, Canon019 | Explicit dependencies; reusable implementation belongs to the responsible component, not a shadow tooling tree or competing layer taxonomy. |
 | Failure and workflow responsibility | Canon011, Canon014, Canon016 | Observable mandatory failures, cohesive entrypoint orchestration, explicit compatibility lifecycle. |
