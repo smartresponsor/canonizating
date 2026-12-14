@@ -49,7 +49,7 @@ The following crosswalk is a development guide to existing normative rules, not 
 | Visible technical responsibility | Canon001, Canon004, Canon006, Canon020 | Role-first source organization and explicit Python/TS/JS module role tokens before context, with language-native casing; optional meaningful context immediately after role, no Operation/Operations directory levels, mandatory intermediate direction, artificial classes or empty role directories. |
 | Explicit boundary contracts | Canon003 | Explicit DTO contracts; semantic evaluation of broad internal annotations belongs to Inspecting (retired Canon012). |
 | Independent component ownership | Canon009, Canon019 | Explicit dependencies and no competing layer taxonomy; potential shadow tooling architecture is reviewed by Inspecting (retired Canon015). |
-| Failure and workflow responsibility | Canon011, Canon016 | Observable mandatory failures and explicit compatibility lifecycle; cohesive entrypoint orchestration is reviewed by Inspecting (retired Canon014). |
+| Failure and workflow responsibility | Canon011 | Observable mandatory failures; cohesive entrypoint orchestration and compatibility lifecycle candidates are reviewed by Inspecting (retired Canon014 and Canon016). |
 | Persistence and effects | Canon049, Canon050, Canon051 | Keep persistence and state models separate from orchestration; make effectful dependencies explicit. |
 | Documentation and migration | Canon010, Canon017, Canon036, Canon055, Canon069 | Preserve shared governance and existing scope; extend evidence only where the target language requires it. |
 
@@ -87,3 +87,5 @@ Retired Canon identities remain reserved and documented under Review/; they are 
 Canon015 is likewise retired and reserved after qualified independent Inspecting analyzers for PHP, Python, TypeScript and JavaScript.
 
 Canon012 is retired and reserved after qualified independent Inspecting typed-boundary analyzers.
+
+Canon016 is retired and reserved after qualified Inspecting compatibility lifecycle analysis.

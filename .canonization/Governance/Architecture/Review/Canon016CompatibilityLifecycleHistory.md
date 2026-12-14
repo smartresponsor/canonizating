@@ -1,3 +1,9 @@
+# Retired Canon016 — historical architecture guidance
+
+Retired from the active normative inventory after destination qualification. This identity is reserved and must not be reused. Inspecting PR #30 merged 59cb55952ee4f33f8e76e69263e481785d7d942b owns php-compatibility-lifecycle. A filename and marker heuristic cannot establish actual compatibility ownership or lifecycle completeness. No deterministic lifecycle metadata schema has been admitted. Original rule retained verbatim below for provenance.
+
+---
+
 # Canon016ExplicitCompatibilityLifecycleRule — Compatibility Surfaces Require an Explicit Lifecycle
 
 ## Identity

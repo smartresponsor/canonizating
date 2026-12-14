@@ -285,3 +285,7 @@ Inspecting PR #28 merged 901f88022774ee8d59d46b254651e74d74a34f93. Four independ
 ## Canon012 retirement — destination qualified
 
 Inspecting PR #29 merged c274f5f4232e91359da04ba0583a4bb32744467a. Four independent typed-boundary analyzers, native quality 129 tests/531 assertions, nine exact legacy finding messages matched, four CLI selections and explicit unavailable failure passed. Retire advisory Canon012, reserve ID and preserve original document. Consumer scope must be explicitly migrated; no speculative gate.
+
+## Canon016 retirement — destination qualified
+
+Inspecting PR #30 merged 59cb55952ee4f33f8e76e69263e481785d7d942b. Native quality 135 tests/562 assertions; six new regression tests, exact four legacy finding messages matched, native CLI passed. Retire advisory Canon016, reserve identity and preserve original document. No speculative replacement gate or new mandatory lifecycle metadata schema.
