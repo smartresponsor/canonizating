@@ -261,3 +261,8 @@ Owner decision: supersede the former minimum fourth-path-level requirement. Tech
 ## 2026-12-13 — No Operation directory exception
 
 Owner clarification: `Service/Operation/Category/` is prohibited, without a conditional exception. Operation/Operations is not an admissible production source directory level in any stack. Use `Service/Category/` or a terminal implementation name directly below the technical role. Existing terminal names such as CrudApiCreateOperation.php and operation.py are unaffected. Canon004 independently rejects these directory tokens regardless of configured subject vocabulary; PHP Entity and subject-first checks remain in force.
+
+
+## 2026-12-13 — Role-first module token order
+
+Owner clarification: do not reverse the technical-role and context tokens inside a module filename. Use builder/builder_invoice.py rather than builder/invoice_builder.py; apply the same explicit role-first module order to TypeScript and JavaScript with native spelling. Repeating the directory role is not mandatory. Existing PHP and Python class-name suffix checks are not changed by this module naming decision.
