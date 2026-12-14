@@ -1,3 +1,9 @@
+# Retired Canon015 — historical architecture guidance
+
+Retired from the active normative inventory after destination parity qualification. This identity remains reserved and must not be reused. Inspecting PR #28 merged 901f88022774ee8d59d46b254651e74d74a34f93 owns independent php-tooling, python-tooling, typescript-tooling and javascript-tooling analyzers. A reusable tooling declaration is an advisory candidate, not proof of runtime coupling. No deterministic runtime dependency predicate has been admitted. Original rule retained verbatim below for provenance.
+
+---
+
 # Canon015NoToolingArchitectureLeakRule — Tooling Must Not Become a Shadow Runtime Architecture
 
 ## Identity

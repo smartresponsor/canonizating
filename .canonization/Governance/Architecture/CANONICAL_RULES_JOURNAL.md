@@ -277,3 +277,7 @@ The migration register at Gating `docs/canon-inspection-migration-inventory.md` 
 ## Canon014 retirement — destination qualified
 
 Inspecting PR #27 (merged c024b4e50928cfce4418dc2e0346479017ac44ed) owns the PHP executable size heuristic. Native quality and CLI passed; exact legacy fixture findings at thresholds 650 and 649. Retire Canon014 from the active rule inventory, reserve the ID, and preserve the original document under Review/. No replacement speculative gate.
+
+## Canon015 retirement — destination qualified
+
+Inspecting PR #28 merged 901f88022774ee8d59d46b254651e74d74a34f93. Four independent tooling analyzers, native quality 111 tests/486 assertions, 36 exact legacy finding messages matched, four native CLI selections passed. Retire advisory Canon015, preserve original document and reserved identity. No replacement speculative gate and no claim of runtime dependency proof.
