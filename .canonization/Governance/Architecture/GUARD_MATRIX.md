@@ -7,7 +7,7 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon | Gating mirror | Guardability | Current status |
 | --- | --- | --- | --- |
 | Canon000 | `Canon000ComponentPrefixRule.php` | semantic + partial hard | implemented; profile-gated by `subject_prefix` |
-| Canon001 | `PHP/Canon001TechnicalRoleFirstRule.php`, `Python/Canon001TechnicalRoleFirstRule.php` | hard + semantic | independent checks; existing PHP unchanged; Python path-only role-first validation |
+| Canon001 | `PHP/Canon001TechnicalRoleFirstRule.php`, `Python/Canon001TechnicalRoleFirstRule.php`, `TypeScript/Canon001TechnicalRoleFirstRule.php`, `JavaScript/Canon001TechnicalRoleFirstRule.php` | hard + semantic | independent checks; PHP/Python unchanged; TS/JS path-only role-first validation |
 | Canon002 | `Canon002InterfaceTreeMirrorsImplementationRule.php` | hard | implemented for typed mirror roots |
 | Canon003 | `Canon003DtoIsExplicitRule.php` | hard | implemented |
 | Canon004 | `PHP/Canon004SubjectFolderPlacementRule.php`, `Python/Canon004SubjectFolderPlacementRule.php`, `TypeScript/Canon004SubjectFolderPlacementRule.php`, `JavaScript/Canon004SubjectFolderPlacementRule.php` | hard + semantic | independent subject-first and unconditional Operation/Operations directory rejection; direct meaningful context allowed; PHP Entity constraints retained |
@@ -25,7 +25,7 @@ Repository-reading automation must also use the inline `## Evidence Contract` in
 | Canon016 | `Canon016ExplicitCompatibilityLifecycleRule.php` | semantic + hard metadata candidates | implemented as lifecycle-metadata review |
 | Canon017 | `Canon017DocumentationMatchesRuntimeRule.php` | composite | implemented; profile-gated by `stale_documentation_tokens` |
 | Canon018 | `Canon018ComposerIdentityMappingRule.php` | hard | implemented; derives namespace and subject identity from `composer.json:name` |
-| Canon019 | `PHP/Canon019NoAlternativeLayerTaxonomyRule.php`, `Python/Canon019NoAlternativeLayerTaxonomyRule.php` | hard + semantic | independent checks; PHP unchanged; Python forbids competing package-level directories |
+| Canon019 | `PHP/Canon019NoAlternativeLayerTaxonomyRule.php`, `Python/Canon019NoAlternativeLayerTaxonomyRule.php`, `TypeScript/Canon019NoAlternativeLayerTaxonomyRule.php`, `JavaScript/Canon019NoAlternativeLayerTaxonomyRule.php` | hard + semantic | independent checks; PHP/Python unchanged; TS/JS forbidden root directories including empty |
 | Canon020 | `Canon020TypedSymfonyRoleRootRule.php` | hard + semantic | implemented for known generic responsibility roots |
 | Canon021 | `Canon021CrudingOwnsGenericCrudRule.php` | semantic + hard candidates | implemented; EasyAdmin CRUD explicitly exempt |
 | Canon022 | `Canon022StandaloneApplicationDependencyBaselineRule.php` | hard | implemented; standalone detected by Symfony boot surfaces |
