@@ -16,6 +16,17 @@ The platform baseline is Symfony 8 and PHP 8.4. `App\\` is the platform namespac
 
 Canonization owns normative meaning. Gating owns executable enforcement. Canonization's local `.gate/` is a self-validation/distributed gate pack and is not a second source of normative architecture rules.
 
+### Deterministic enforcement and semantic inspection
+
+Owner decision (2026-12-13): Canonization defines objective platform-specific invariants with an explicit applicability predicate, evidence contract and deterministic acceptance criterion. Gating owns PASS/FAIL enforcement of applicable invariants. Inspecting owns semantic review, design quality, code smells, architectural leakage candidates, SOLID, maintainability, confidence and remediation. A heuristic is not elevated to a mandatory violation merely because a parser can detect it.
+
+Non-applicability is a distinct technical state, not a PASS. Missing or invalid mandatory evidence for an applicable rule must fail rather than be hidden by SKIPPED or a warning. Operational/reporting metadata is distinct from the normative outcome. A confirmed applicable violation may not be downgraded or suppressed by reporting configuration; an actual normative exception must be explicitly defined by the owner contract and deterministically evaluated. Objective thresholds and required evidence remain gating concerns; subjective quality judgments belong to Inspecting.
+
+Migration is staged. Existing semantic/advisory findings and their tests must remain preserved until independent destination analyzers are qualified. Mixed rules retain their deterministic predicates, and review-only branches move to Inspecting. Entirely advisory identities require an explicit retirement/history mapping and synchronized mirror/registry changes. This decision sets the target boundary; existing executor behavior is not claimed to have completed cutover. Do not admit additional advisory rules to Gating during migration. Inspecting does not invoke Gating executors or depend on Gating at runtime to generate its findings.
+
+Track: smartresponsor/canonizating#9, smartresponsor/gating#26, smartresponsor/inspecting#26. The implementation inventory is maintained in Gating's `docs/canon-inspection-migration-inventory.md`.
+
+
 Agent-facing summaries such as root `AGENTS.md` may project the canon for a specific tool or workflow, but must not become an independent competing source of truth.
 
 ## Rule identity and mirror contract
