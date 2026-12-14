@@ -281,3 +281,7 @@ Inspecting PR #27 (merged c024b4e50928cfce4418dc2e0346479017ac44ed) owns the PHP
 ## Canon015 retirement — destination qualified
 
 Inspecting PR #28 merged 901f88022774ee8d59d46b254651e74d74a34f93. Four independent tooling analyzers, native quality 111 tests/486 assertions, 36 exact legacy finding messages matched, four native CLI selections passed. Retire advisory Canon015, preserve original document and reserved identity. No replacement speculative gate and no claim of runtime dependency proof.
+
+## Canon012 retirement — destination qualified
+
+Inspecting PR #29 merged c274f5f4232e91359da04ba0583a4bb32744467a. Four independent typed-boundary analyzers, native quality 129 tests/531 assertions, nine exact legacy finding messages matched, four CLI selections and explicit unavailable failure passed. Retire advisory Canon012, reserve ID and preserve original document. Consumer scope must be explicitly migrated; no speculative gate.

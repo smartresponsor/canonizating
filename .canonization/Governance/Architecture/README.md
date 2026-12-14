@@ -47,7 +47,7 @@ The following crosswalk is a development guide to existing normative rules, not 
 | Architectural concern | Existing Canon anchors | Extension direction |
 | --- | --- | --- |
 | Visible technical responsibility | Canon001, Canon004, Canon006, Canon020 | Role-first source organization and explicit Python/TS/JS module role tokens before context, with language-native casing; optional meaningful context immediately after role, no Operation/Operations directory levels, mandatory intermediate direction, artificial classes or empty role directories. |
-| Explicit boundary contracts | Canon003, Canon012 | Typed DTOs, records, schemas, value objects or equivalent explicit contracts; validate dynamic data at the boundary. |
+| Explicit boundary contracts | Canon003 | Explicit DTO contracts; semantic evaluation of broad internal annotations belongs to Inspecting (retired Canon012). |
 | Independent component ownership | Canon009, Canon019 | Explicit dependencies and no competing layer taxonomy; potential shadow tooling architecture is reviewed by Inspecting (retired Canon015). |
 | Failure and workflow responsibility | Canon011, Canon016 | Observable mandatory failures and explicit compatibility lifecycle; cohesive entrypoint orchestration is reviewed by Inspecting (retired Canon014). |
 | Persistence and effects | Canon049, Canon050, Canon051 | Keep persistence and state models separate from orchestration; make effectful dependencies explicit. |
@@ -85,3 +85,5 @@ When executable evidence is declared, applicability must be established cheaply 
 Retired Canon identities remain reserved and documented under Review/; they are excluded from active mirror coverage. Canon014 has been retired to Inspecting after destination qualification.
 
 Canon015 is likewise retired and reserved after qualified independent Inspecting analyzers for PHP, Python, TypeScript and JavaScript.
+
+Canon012 is retired and reserved after qualified independent Inspecting typed-boundary analyzers.
