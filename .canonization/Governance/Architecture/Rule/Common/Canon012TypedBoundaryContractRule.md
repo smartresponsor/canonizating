@@ -3,7 +3,7 @@
 ## Identity
 
 Canon: `Canon012`
-Independent Gating rules: `PHP/Canon012TypedBoundaryContractRule.php` (`canon.012.typed_boundary_contract`), `Python/Canon012TypedBoundaryContractRule.php` (`canon.012.python.typed_boundary_contract`).
+Independent Gating rules: `PHP/Canon012TypedBoundaryContractRule.php` (`canon.012.typed_boundary_contract`), `Python/Canon012TypedBoundaryContractRule.php` (`canon.012.python.typed_boundary_contract`), `TypeScript/Canon012TypedBoundaryContractRule.php` (`canon.012.typescript.typed_boundary_contract`), `JavaScript/Canon012TypedBoundaryContractRule.php` (`canon.012.javascript.typed_boundary_contract`).
 
 ## Requirement
 Dynamic external or framework data may enter as arrays or mixed values at a real boundary, but meaningful application contracts must be translated into typed DTOs, value objects, enums, entities, or other explicit typed structures before they become stable internal API.
@@ -20,14 +20,16 @@ Configuration readers, decoded external payloads, framework metadata, generic se
 ## Guardability
 Semantic with hard candidates. Gating may identify public mixed/array contracts in selected internal role roots, while profiles define legitimate dynamic boundaries. Python independently examines explicit parameter and return annotations of module-level functions and class methods (including async, excluding double-underscore names) in declared `component.python_typed_boundary_internal_roots`. Broad dynamic shapes are review candidates, not proven violations. Missing annotations and ordinary type errors remain native static-analysis concerns. Local nested functions are outside this contour. Selected Python checks fail on invalid, empty, unreadable or unparseable scope.
 
+TypeScript and JavaScript independently inspect explicit internal signatures within `component.typescript_typed_boundary_internal_roots` and `component.javascript_typed_boundary_internal_roots`. TypeScript uses native annotations; JavaScript uses attached JSDoc parameter/return annotations. Known broad shapes (any, unknown, object, unrestricted common containers and broad index signatures) are review candidates. Inspect top-level function declarations, direct top-level variable function/arrow initializers, and non-private methods/accessors/constructors of top-level classes (TS interface methods also). No type checker, arbitrary aliases, missing annotations, inferred contracts or nested signatures are covered. Invalid scope, unavailable parser or reported parser diagnostics fail. NodeJS uses the actual source language.
+
 ## Evidence Contract
 ```yaml
 evidence_contract:
-  gating_profiles: [PHP, Python]
-  coverage: "existing PHP internal role roots; Python module functions and class methods except double-underscore names in explicitly declared python_typed_boundary_internal_roots"
-  extraction: [relative_path, declared_type, method_signature, parameter_types, return_type, phpdoc_shape_types, python_explicit_annotation_shapes, python_signature_locations, python_inventory_and_parse_status]
+  gating_profiles: [PHP, Python, TypeScript, JavaScript]
+  coverage: "existing PHP internal role roots; Python module functions and class methods except double-underscore names in explicitly declared python_typed_boundary_internal_roots; TS explicit annotations and JS JSDoc on selected internal signatures"
+  extraction: [relative_path, declared_type, method_signature, parameter_types, return_type, phpdoc_shape_types, python_explicit_annotation_shapes, python_signature_locations, python_inventory_and_parse_status, ts_explicit_type_nodes, js_jsdoc_type_nodes, js_ts_signature_locations, parser_evidence_status]
   body_read: candidates_only
   reasoning: candidates_only
-  escalation: [mixed_or_unshaped_array_candidate, framework_boundary_ambiguity, intentionally_dynamic_extension_point, python_scope_or_parse_failure]
-  executable_evidence: ["Gating PHP Canon012 findings", "Gating Python Canon012 AST signature candidates"]
+  escalation: [mixed_or_unshaped_array_candidate, framework_boundary_ambiguity, intentionally_dynamic_extension_point, python_scope_or_parse_failure, js_ts_scope_or_parser_failure]
+  executable_evidence: ["Gating PHP Canon012 findings", "Gating Python Canon012 AST signature candidates", "Gating TypeScript Canon012 AST candidates", "Gating JavaScript Canon012 JSDoc AST candidates"]
 ```
