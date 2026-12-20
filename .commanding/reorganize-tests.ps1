@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Oleksandr Tishchenko / Marketing America Corp
 param([switch]$DryRun)
 
 $repoRoot  = Split-Path -Parent $MyInvocation.MyCommand.Path

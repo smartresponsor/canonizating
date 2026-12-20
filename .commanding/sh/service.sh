@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Oleksandr Tishchenko / Marketing America Corp
 while true; do
   clear
   echo -e "\e[1m"

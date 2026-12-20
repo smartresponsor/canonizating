@@ -1,4 +1,5 @@
 \
+# Copyright (c) 2026 Oleksandr Tishchenko / Marketing America Corp
 #!/usr/bin/env bash
 set -euo pipefail
 

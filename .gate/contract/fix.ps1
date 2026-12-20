@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Oleksandr Tishchenko / Marketing America Corp
 [CmdletBinding()]
 param(
   [Parameter(Mandatory = $false)]
