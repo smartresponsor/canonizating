@@ -5,5 +5,10 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-& (Join-Path $RepoRoot ".gate/quality/ps1/phpstan-run.ps1") -RepoRoot $RepoRoot
-& (Join-Path $RepoRoot ".gate/quality/ps1/rector-run.ps1") -RepoRoot $RepoRoot
+$root = (Resolve-Path -LiteralPath $RepoRoot).Path
+if (-not (Get-Command bash -ErrorAction SilentlyContinue)) {
+  throw "bash not found. Install Git for Windows (Git Bash) or provide bash in PATH."
+}
+$runner = Join-Path $root ".gate/quality/sh/quality-run.sh"
+& bash $runner $root
+exit $LASTEXITCODE

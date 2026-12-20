@@ -9,6 +9,11 @@
         "config": ".gate/quality/php/rector.php",
         "runner_ps1": ".gate/quality/ps1/rector-run.ps1"
       }
+    },
+    "owner_pack": {
+      "runner_sh": ".gate/quality/sh/quality-run.sh",
+      "runner_ps1": ".gate/quality/ps1/quality-run.ps1",
+      "scope": "Tracked PHP syntax; read-only"
     }
   }
 }

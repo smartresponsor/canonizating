@@ -24,7 +24,8 @@ Run the canonical gate from the repository root:
 
 The gate runs root-contract checks, gitignore checks, naming/lint checks, layer-mirror checks, and optional quality checks.
 
-Set `QUALITY=1` to include the quality stage when invoking the shell gate.
+Set `QUALITY=1` to also lint the tracked PHP tooling files with PHP CLI.
+See [owner-pack quality](.gate/quality/README.md) for scope and prerequisites.
 
 ## Canonical locations
 
