@@ -5,7 +5,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-$Header = "Copyright (c) 2025 Oleksandr Tishchenko / Marketing America Corp"
+$Holder = "Oleksandr Tishchenko / Marketing America Corp"
 $IgnoreDir = @(".git","node_modules","vendor","var","build","dist",".idea",".vscode","cache","fixture")
 $Ext = @(".php",".js",".ts",".tsx",".sh",".ps1")
 
@@ -21,7 +21,9 @@ Get-ChildItem -Path $Root -Recurse -File | ForEach-Object {
   if ($Ext -notcontains $_.Extension) { return }
 
   $head = Get-Content -Path $_.FullName -TotalCount 10 -ErrorAction SilentlyContinue
-  if (-not ($head -join "`n").Contains($Header)) {
+  $text = $head -join "`n"
+  if (-not ($text.Contains("Copyright (c) 2025 $Holder") -or
+            $text.Contains("Copyright (c) 2026 $Holder"))) {
     Write-Output ("missing header: " + $_.FullName)
     $script:bad = $script:bad + 1
   }

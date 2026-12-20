@@ -5,7 +5,7 @@ set -euo pipefail
 ROOT="${1:-.}"
 ROOT="$(cd "$ROOT" && pwd)"
 
-HEADER='Copyright (c) 2025 Oleksandr Tishchenko / Marketing America Corp'
+HOLDER='Oleksandr Tishchenko / Marketing America Corp'
 
 IGNORE_DIR=(.git node_modules vendor var build dist .idea .vscode cache fixture)
 EXT=(php js ts tsx sh ps1)
@@ -40,7 +40,8 @@ while IFS= read -r -d '' f; do
     continue
   fi
   head_txt="$(head -n 12 "$f" 2>/dev/null || true)"
-  if [[ "$head_txt" != *"$HEADER"* ]]; then
+  if [[ "$head_txt" != *"Copyright (c) 2025 $HOLDER"* &&
+        "$head_txt" != *"Copyright (c) 2026 $HOLDER"* ]]; then
     echo "missing header: $rel"
     bad=$((bad+1))
   fi
