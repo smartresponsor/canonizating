@@ -81,7 +81,6 @@ if command -v node >/dev/null 2>&1; then
   run_step "no-plural-check" node ".gate/linting/js/no-plural-check.js" "$REPO_ROOT"
   run_step "layer-mirror-check-js" node ".gate/linting/js/layer-mirror-check.js" "$REPO_ROOT"
   run_step "doc-name-check-js" node ".gate/linting/js/doc-name-check.js" "$REPO_ROOT"
-  run_step "archive-name-check-js" node ".gate/linting/js/archive-name-check.js" "$REPO_ROOT"
 else
   echo "[gate] node not found, skipping JS linting checks"
 fi
@@ -89,7 +88,9 @@ fi
 run_step "copyright-header-check" bash ".gate/linting/sh/copyright-header-check.sh" "$REPO_ROOT"
 run_step "layer-mirror-check-sh" bash ".gate/linting/sh/layer-mirror-check.sh" "$REPO_ROOT"
 run_step "doc-name-check-sh" bash ".gate/linting/sh/doc-name-check.sh" "$REPO_ROOT"
-run_step "archive-flat-root-check" bash ".gate/linting/sh/archive-flat-root-check.sh" "$REPO_ROOT"
+
+# Archive checks require a file and belong to explicit archive workflows.
+# Like the PowerShell gate, this repository gate takes only a worktree root.
 
 if [[ "$QUALITY" == "1" ]]; then
   run_step "quality-run" bash ".gate/quality/sh/quality-run.sh" "$REPO_ROOT"
