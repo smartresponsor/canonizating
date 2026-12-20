@@ -5,7 +5,7 @@
  * Doc file naming contract checker: {domain}-{subdomain}-{kind}-{name}.{ext}
  *
  * Usage:
- *   node owner/lint/doc-name-check.js --root . --domain canon
+ *   node .gate/linting/js/doc-name-check.js --root . --domain canon
  * Options:
  *   --root <path>     repo root (default: .)
  *   --domain <name>   expected domain segment (default: canon)

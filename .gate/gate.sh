@@ -79,8 +79,8 @@ run_step "gitignore-template-check" bash ".gate/contract/sh/gitignore-template-c
 # Linting (fast checks) - JS checks require node
 if command -v node >/dev/null 2>&1; then
   run_step "no-plural-check" node ".gate/linting/js/no-plural-check.js" "$REPO_ROOT"
-  run_step "layer-mirror-check-js" node ".gate/linting/js/layer-mirror-check.js" "$REPO_ROOT"
-  run_step "doc-name-check-js" node ".gate/linting/js/doc-name-check.js" "$REPO_ROOT"
+  run_step "layer-mirror-check-js" node ".gate/linting/js/layer-mirror-check.js" --path "$REPO_ROOT"
+  run_step "doc-name-check-js" node ".gate/linting/js/doc-name-check.js" --root "$REPO_ROOT"
 else
   echo "[gate] node not found, skipping JS linting checks"
 fi

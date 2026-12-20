@@ -13,4 +13,5 @@ if [[ -n "$DIR" ]]; then
   ARGS+=(--dir "$DIR")
 fi
 
-node "$ROOT/owner/lint/doc-name-check.js" "${ARGS[@]}"
+CHECKER="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../js" && pwd)/doc-name-check.js"
+node "$CHECKER" "${ARGS[@]}"

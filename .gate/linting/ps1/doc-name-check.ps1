@@ -10,5 +10,6 @@ $repoRoot = Resolve-Path -Path $Root
 $cmd = @("--root", $repoRoot, "--domain", $Domain)
 if ($Dir -ne "") { $cmd += @("--dir", $Dir) }
 
-node (Join-Path $repoRoot "owner/lint/doc-name-check.js") @cmd
+$checker = Join-Path (Split-Path $PSScriptRoot -Parent) "js/doc-name-check.js"
+node $checker @cmd
 exit $LASTEXITCODE
