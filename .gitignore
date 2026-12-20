@@ -276,3 +276,6 @@ Thumbs.db
 node_modules/
 /.env.local
 /.env.*.local
+
+# Owner-side gate diagnostics
+/.report/
